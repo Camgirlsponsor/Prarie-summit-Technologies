@@ -109,7 +109,7 @@ document.addEventListener("DOMContentLoaded", function () {
         "Topic: " + topic + "\n\n" +
         message;
       window.location.href =
-        "mailto:prairiesummittech@outlook.com" +
+        "mailto:admin@prairiesummittech.net" +
         "?subject=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(body);
       var status = form.querySelector(".form-status");
@@ -117,7 +117,7 @@ document.addEventListener("DOMContentLoaded", function () {
         status.hidden = false;
         status.classList.add("is-success");
         status.textContent = "Thanks" + (first ? ", " + first : "") +
-          " — your email app should open with this message ready to send. If it doesn't, email prairiesummittech@outlook.com.";
+          " — your email app should open with this message ready to send. If it doesn't, email admin@prairiesummittech.net.";
       }
     });
   }
