@@ -1,6 +1,6 @@
 # Prairie Summit Technologies
 
-The official marketing website for **Prairie Summit Technologies** — a Wichita, Kansas company working across 3D printing, general commerce, and tech & crypto tooling.
+The official marketing website for **Prairie Summit Technologies** — a Wichita, Kansas company working across 3D printing, computer refurbishing & recycling, general commerce, and tech & crypto tooling.
 
 Live site: [https://prairiesummittech.net](https://prairiesummittech.net)
 
@@ -14,18 +14,19 @@ A fast, dependency-free static website: four pages of plain HTML, one shared sty
 
 - A modern, dark "web3" design system — a blue-to-amber gradient accent on a near-black background, glass-panel cards, and drifting glow orbs
 - A full-viewport animated particle-network background (drifting nodes connected by faint lines, rendered on `<canvas>`) that pauses on hidden tabs and drops to a single static frame for visitors with `prefers-reduced-motion` set
+- A full-width homepage hero built around the brand name: a dawn sky over layered inline-SVG mountain ranges and the logo's two-peak summit, with a sun rising behind it. One orchestrated entrance (sun rises, ranges lift in, ridge lines draw), a gentle pointer parallax on desktop, no extra requests or libraries, and a static final frame for `prefers-reduced-motion`
 - Gradient headline text, glowing status-pill badges, and an animated light-sweep divider between the header and page content
 - Scroll-reveal animations — cards and section headers fade/slide in as you scroll (skipped automatically for visitors with `prefers-reduced-motion` set)
 - Fully responsive, with a collapsing mobile nav
 - Four pages: Home, Services, About, Contact, plus a custom 404
-- A contact form that opens a pre-filled email to `prairiesummittech@outlook.com`
+- A contact form (`contact.html?topic=computers` preselects the computer refurb / selling option) that opens a pre-filled email to `prairiesummittech@outlook.com`
 - Search-ready markup: unique titles and descriptions, canonical URLs, Open Graph/Twitter cards, JSON-LD, `robots.txt`, and `sitemap.xml`
 
 ## Project structure
 
 ```
 index.html              Home
-services.html           Services — 3D printing, general commerce, tech & crypto tools
+services.html           Services — 3D printing, general commerce, tech & crypto tools, computer refurb & recycling
 about.html              About — company story
 contact.html            Contact — info card + form
 404.html                Custom not-found page (used by GitHub Pages)
