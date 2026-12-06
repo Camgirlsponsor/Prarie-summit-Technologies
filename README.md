@@ -14,7 +14,7 @@ A fast, dependency-free static website: four pages of plain HTML, one shared sty
 
 - A modern, dark "web3" design system — a blue-to-amber gradient accent on a near-black background, glass-panel cards, and drifting glow orbs
 - A full-viewport animated particle-network background (drifting nodes connected by faint lines, rendered on `<canvas>`) that pauses on hidden tabs and drops to a single static frame for visitors with `prefers-reduced-motion` set
-- A homepage hero built around the brand name: an inline-SVG summit drawn as stacked ridge layers, with a sun rising behind it on load. One orchestrated entrance (sun rises, ridges draw in, copy settles), no extra requests or libraries, and a static final frame for `prefers-reduced-motion`
+- A full-width homepage hero built around the brand name: a dawn sky over layered inline-SVG mountain ranges and the logo's two-peak summit, with a sun rising behind it. One orchestrated entrance (sun rises, ranges lift in, ridge lines draw), a gentle pointer parallax on desktop, no extra requests or libraries, and a static final frame for `prefers-reduced-motion`
 - Gradient headline text, glowing status-pill badges, and an animated light-sweep divider between the header and page content
 - Scroll-reveal animations — cards and section headers fade/slide in as you scroll (skipped automatically for visitors with `prefers-reduced-motion` set)
 - Fully responsive, with a collapsing mobile nav

@@ -58,6 +58,30 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
+  // Home hero: gentle pointer parallax on the landscape layers (fine pointers only).
+  var heroHome = document.querySelector(".hero-home");
+  var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var finePointer = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
+  if (heroHome && !calm && finePointer) {
+    var pending = false, px = 0, py = 0;
+    heroHome.addEventListener("pointermove", function (e) {
+      var r = heroHome.getBoundingClientRect();
+      px = ((e.clientX - r.left) / r.width) * 2 - 1;
+      py = ((e.clientY - r.top) / r.height) * 2 - 1;
+      if (pending) return;
+      pending = true;
+      requestAnimationFrame(function () {
+        heroHome.style.setProperty("--px", px.toFixed(3));
+        heroHome.style.setProperty("--py", py.toFixed(3));
+        pending = false;
+      });
+    }, { passive: true });
+    heroHome.addEventListener("pointerleave", function () {
+      heroHome.style.setProperty("--px", "0");
+      heroHome.style.setProperty("--py", "0");
+    });
+  }
+
   var yearEl = document.getElementById("year");
   if (yearEl) {
     yearEl.textContent = new Date().getFullYear();
