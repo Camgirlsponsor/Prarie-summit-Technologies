@@ -19,7 +19,7 @@ A fast, dependency-free static website: four pages of plain HTML, one shared sty
 - Scroll-reveal animations — cards and section headers fade/slide in as you scroll (skipped automatically for visitors with `prefers-reduced-motion` set)
 - Fully responsive, with a collapsing mobile nav
 - Four pages: Home, Services, About, Contact, plus a custom 404
-- A contact form (`contact.html?topic=computers` preselects the computer refurb / selling option) that opens a pre-filled email to `prairiesummittech@outlook.com`
+- A contact form (`contact.html?topic=computers` preselects the computer refurb / selling option) that opens a pre-filled email to `admin@prairiesummittech.net`
 - Search-ready markup: unique titles and descriptions, canonical URLs, Open Graph/Twitter cards, JSON-LD, `robots.txt`, and `sitemap.xml`
 
 ## Project structure
@@ -91,7 +91,7 @@ Optional later: add a real phone number and social profile URLs to the footer an
 
 ### Contact form
 
-Submitting the form on `contact.html` opens the visitor’s email app with a message addressed to `prairiesummittech@outlook.com`. If you later want submissions to land in the inbox without opening a mail client, connect [Formspree](https://formspree.io) or Netlify Forms and drop the JavaScript `preventDefault` in `js/main.js`.
+Submitting the form on `contact.html` opens the visitor’s email app with a message addressed to `admin@prairiesummittech.net`. If you later want submissions to land in the inbox without opening a mail client, connect [Formspree](https://formspree.io) or Netlify Forms and drop the JavaScript `preventDefault` in `js/main.js`.
 
 ## Customizing the design
 
