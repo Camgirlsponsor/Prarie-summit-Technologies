@@ -65,6 +65,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var form = document.querySelector(".contact-form");
   if (form) {
+    // contact.html?topic=computers preselects the computer refurb / buying option.
+    var topicSelect = form.querySelector("#topic");
+    var topicParam = new URLSearchParams(window.location.search).get("topic");
+    if (topicSelect && topicParam === "computers") {
+      topicSelect.selectedIndex = 1;
+    }
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var name = ((form.querySelector("#name") || {}).value || "").trim();
